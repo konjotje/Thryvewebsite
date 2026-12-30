@@ -14,23 +14,6 @@ export const StructureAndAudit: React.FC = () => {
     <section className="bg-thryve-dark pt-32 pb-16 md:pt-40 md:pb-24 border-t border-white/5 relative overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-b from-thryve-accent/5 via-transparent to-transparent pointer-events-none"></div>
       
-      <div className="max-w-7xl mx-auto px-6 relative z-10 text-center mb-10 md:mb-14">
-        <motion.div
-           initial={{ opacity: 0, y: 20 }}
-           whileInView={{ opacity: 1, y: 0 }}
-           viewport={{ once: true }}
-           transition={{ duration: 0.6 }}
-        >
-          <span className="text-thryve-accent text-sm font-bold tracking-widest uppercase mb-4 block">
-            {t('audit.subtitle')}
-          </span>
-          <h2 className="text-xl sm:text-3xl md:text-5xl mb-4 md:mb-6 mx-auto max-w-full break-words leading-tight">
-            <span className="block text-[24px] md:text-[48px]">{t('audit.title1')}</span>
-            <span className="block !text-thryve-accent italic mt-2 text-[24px] md:text-[48px]">{t('audit.title2')}</span>
-          </h2>
-        </motion.div>
-      </div>
-
       {/* Performance Audit Section */}
       <div 
         ref={auditSectionRef}
@@ -67,8 +50,23 @@ export const StructureAndAudit: React.FC = () => {
         </motion.div>
       </div>
 
-      {/* Video Section */}
-      <div className="max-w-7xl mx-auto px-6 relative z-10 pt-14 md:pt-20">
+      {/* Header & Video Section */}
+      <div className="max-w-7xl mx-auto px-6 relative z-10 text-center pt-16 md:pt-24">
+        <motion.div
+           initial={{ opacity: 0, y: 20 }}
+           whileInView={{ opacity: 1, y: 0 }}
+           viewport={{ once: true }}
+           transition={{ duration: 0.6 }}
+        >
+          <span className="text-thryve-accent text-sm font-bold tracking-widest uppercase mb-4 block">
+            {t('audit.subtitle')}
+          </span>
+          <h2 className="text-xl sm:text-3xl md:text-5xl mb-8 md:mb-12 mx-auto max-w-full break-words leading-tight">
+            <span className="block text-[24px] md:text-[48px]">{t('audit.title1')}</span>
+            <span className="block !text-thryve-accent italic mt-2 text-[24px] md:text-[48px]">{t('audit.title2')}</span>
+          </h2>
+        </motion.div>
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
