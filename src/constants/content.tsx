@@ -72,8 +72,8 @@ export const THRYVE_METHOD_CONTENT_BY_LANG: Record<'NL' | 'ENG', ThryveMethodCon
   NL: {
     title: "THE THRYVE METHOD",
     paragraphs: [
-      "Ik ben Iven van Stekelenburg, fysiotherapeut en peak performance coach. Met ruim acht jaar ervaring in training, herstel en leefstijl help ik mensen die veel van zichzelf vragen om hun lichaam én geest op hun best te krijgen.",
-      "The Thryve Method kijkt naar het hele plaatje: training, herstel, slaap, voeding, focus en mindset. Geen losse onderdelen of extreme regimes, maar een complete aanpak die past in jouw leven. Geen quick fixes, maar systemen die werken onder druk en die je vol kunt houden."
+      "Ik ben Iven van Stekelenburg, fysiotherapeut en peak performance coach. Met ruim acht jaar ervaring in training, herstel en leefstijl, en evenveel jaren eigen krachttraining-ervaring, help ik mensen die veel van zichzelf vragen om hun lichaam én geest op hun best te krijgen. Als fysiotherapeut herken ik wat je lichaam wel en niet aankan, zodat we vooruitgaan zonder blessures.",
+      "The Thryve Method kijkt naar het hele plaatje: training, herstel, slaap, voeding, focus en mindset. Omdat ik volledig online werk, begeleid ik je verder dan een coach die alleen naast je staat in de gym. Geen losse onderdelen of extreme regimes, maar een complete aanpak die past in jouw leven. Want alles beïnvloedt alles."
     ],
     bullets: [
       { text: "Meer focus, minder afleiding", icon: Target },
@@ -86,8 +86,8 @@ export const THRYVE_METHOD_CONTENT_BY_LANG: Record<'NL' | 'ENG', ThryveMethodCon
   ENG: {
     title: "THE THRYVE METHOD",
     paragraphs: [
-      "I am Iven van Stekelenburg, physiotherapist and peak performance coach. With over eight years of experience in training, recovery, and lifestyle, I help high-demand individuals get both their body and mind in peak condition.",
-      "The Thryve Method looks at the complete picture: training, recovery, sleep, nutrition, focus, and mindset. No isolated components or extreme regimes, but a complete approach that fits your life. No quick fixes, but systems that work under pressure and can be sustained."
+      "I am Iven van Stekelenburg, physiotherapist and peak performance coach. With over eight years of experience in training, recovery, and lifestyle, and just as many years of personal strength training experience, I help people who demand a lot from themselves get both their body and mind to perform at their best. As a physiotherapist, I recognize what your body can and cannot handle, so we move forward without injuries.",
+      "The Thryve Method looks at the complete picture: training, recovery, sleep, nutrition, focus, and mindset. Because I work fully online, I guide you far beyond a coach who only stands beside you in the gym. No isolated components or extreme regimes, but a complete approach that fits your life. Because everything influences everything."
     ],
     bullets: [
       { text: "More focus, less distraction", icon: Target },

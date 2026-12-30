@@ -3,9 +3,12 @@ import { useEffect } from 'react';
 import { motion } from 'motion/react';
 import { useLanguage } from '../../context/LanguageContext';
 import { OnboardingTimeline } from './OnboardingTimeline';
+import { buildWhatsAppUrl, WhatsAppIcon } from '../ui/WhatsAppButton';
 
 export const Contact = () => {
   const { t } = useLanguage();
+  // Gebruik dezelfde WhatsApp-URL en vooraf ingevulde tekst als de zwevende knop rechtsonder.
+  const whatsappUrl = buildWhatsAppUrl(t('whatsapp.message'));
 
   useEffect(() => {
     (async function () {
@@ -25,12 +28,24 @@ export const Contact = () => {
             transition={{ duration: 1.0 }}
             className="text-center"
           >
-            <div className="text-thryve-accent text-xs font-bold tracking-widest uppercase mb-4">Contact</div>
+            <div className="text-thryve-accent text-xs font-bold tracking-widest uppercase mb-4">{t('contact.badge')}</div>
             <h2 className="mb-6 uppercase" dangerouslySetInnerHTML={{ __html: t('contact.title') }} />
             <OnboardingTimeline />
             <div className="max-w-2xl mx-auto">
               <p className="text-thryve-cream/70 leading-relaxed text-[14px] w-[648px] max-w-full mx-auto">
                 {t('contact.desc')}
+              </p>
+              <p className="mt-4 text-[14px]">
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={t('whatsapp.aria_label')}
+                  className="inline-flex items-center gap-1.5 text-thryve-accent font-medium underline underline-offset-4 decoration-emerald-400/50 hover:text-emerald-300 hover:decoration-emerald-300 transition-colors"
+                >
+                  <span>{t('contact.whatsapp_cta')}</span>
+                  <WhatsAppIcon className="w-4 h-4 shrink-0" />
+                </a>
               </p>
             </div>
           </motion.div>

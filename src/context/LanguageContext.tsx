@@ -45,18 +45,19 @@ const UI_TRANSLATIONS: Record<Language, Record<string, string>> = {
     'faq.title': 'VEELGESTELDE VRAGEN',
 
     // Contact
-    'contact.badge': 'Contact',
+    'contact.badge': 'Aanmeldproces',
     'contact.title': 'KLAAR OM TE\nSTARTEN?',
     'contact.desc': 'Plan een gratis en vrijblijvende kennismaking. We bespreken je doelen, brengen je grootste obstakels in kaart en je ontdekt hoe The Thryve Method je verder kan helpen.',
+    'contact.whatsapp_cta': 'Of app me direct via WhatsApp',
 
     // Onboarding / Aanmeldproces tijdlijn
     'onboarding.subtitle': 'Aanmeldproces',
     'onboarding.step1.label': 'Stap 1',
-    'onboarding.step1.text': 'Stuur een appje of boek direct een gratis kennismaking',
+    'onboarding.step1.text': 'Neem contact op via WhatsApp of boek direct een gratis kennismaking.',
     'onboarding.step2.label': 'Stap 2',
-    'onboarding.step2.text': 'Ontvang het intakeformulier en lever data aan',
+    'onboarding.step2.text': "Vul het intakeformulier in, deel je startfoto's en nodige info.",
     'onboarding.step3.label': 'Stap 3',
-    'onboarding.step3.text': 'Ontvang je volledige plan binnen 3 werkdagen',
+    'onboarding.step3.text': 'Ontvang binnen enkele dagen je plan en start direct je traject.',
 
     // Floating WhatsApp-knop
     'whatsapp.message': 'Hoi Iven, ik ben geïnteresseerd in je coaching en zou graag meer willen weten over de opties.',
@@ -157,18 +158,19 @@ const UI_TRANSLATIONS: Record<Language, Record<string, string>> = {
     'faq.title': 'FREQUENTLY ASKED QUESTIONS',
 
     // Contact
-    'contact.badge': 'Contact',
+    'contact.badge': 'Onboarding Process',
     'contact.title': 'READY TO\nSTART?',
     'contact.desc': 'Schedule a free, no-obligation introduction. We will discuss your goals, map out your biggest obstacles, and explore how The Thryve Method can help you move forward.',
+    'contact.whatsapp_cta': 'Or message me directly on WhatsApp',
 
     // Onboarding / Aanmeldproces timeline
     'onboarding.subtitle': 'Onboarding Process',
     'onboarding.step1.label': 'Step 1',
-    'onboarding.step1.text': 'Send a WhatsApp message or book a free intro call directly',
+    'onboarding.step1.text': 'Get in touch via WhatsApp or book a free intro call directly.',
     'onboarding.step2.label': 'Step 2',
-    'onboarding.step2.text': 'Receive the intake form and submit your data',
+    'onboarding.step2.text': 'Complete the intake form, share your starting photos and info.',
     'onboarding.step3.label': 'Step 3',
-    'onboarding.step3.text': 'Receive your complete plan within 3 business days',
+    'onboarding.step3.text': 'Receive your personal plan within days and start right away.',
 
     // Floating WhatsApp button
     'whatsapp.message': "Hi Iven, I'm interested in your coaching and would like to know more about the options available.",

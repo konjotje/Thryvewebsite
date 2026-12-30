@@ -61,11 +61,6 @@ export const OnboardingTimeline = () => {
       className="max-w-4xl mx-auto mt-6 mb-10"
       aria-label={t('onboarding.subtitle')}
     >
-      {/* Subtitel boven de drie stappen */}
-      <p className="text-center font-heading text-xs font-bold tracking-[0.22em] uppercase text-thryve-accent mb-8">
-        {t('onboarding.subtitle')}
-      </p>
-
       {/* Container voor de tijdlijn: verticaal op mobiel, horizontaal vanaf tablet/desktop */}
       <div className="relative">
         {/* Horizontale verbindingslijn (alleen zichtbaar op tablet/desktop) */}
