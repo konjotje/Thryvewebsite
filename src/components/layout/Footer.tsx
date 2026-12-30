@@ -1,9 +1,11 @@
 import { Instagram, Mail, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../../context/LanguageContext';
+import { buildWhatsAppUrl, WhatsAppIcon } from '../ui/WhatsAppButton';
 
 export const Footer = () => {
   const { t } = useLanguage();
+  const whatsappUrl = buildWhatsAppUrl(t('whatsapp.message'));
 
   return (
     <footer className="pt-16 pb-8 border-t border-white/10 bg-black/40 backdrop-blur-sm">
@@ -28,8 +30,8 @@ export const Footer = () => {
           <div className="flex flex-col gap-4">
             <h3 className="text-white font-bold tracking-widest uppercase text-sm mb-2">{t('footer.nav_title')}</h3>
             <nav className="flex flex-col gap-3 text-sm text-thryve-cream/80" aria-label="Footer Navigatie">
-              <Link to="/#method" className="hover:text-white transition-colors w-fit">{t('nav.method')}</Link>
               <Link to="/#stories" className="hover:text-white transition-colors w-fit">{t('nav.stories')}</Link>
+              <Link to="/#method" className="hover:text-white transition-colors w-fit">{t('nav.method')}</Link>
               <Link to="/#testimonials" className="hover:text-white transition-colors w-fit">{t('nav.reviews')}</Link>
               <Link to="/#faq" className="hover:text-white transition-colors w-fit">{t('nav.faq')}</Link>
               <Link to="/performance-audit" className="hover:text-white transition-colors w-fit text-thryve-accent">{t('nav.audit')}</Link>
@@ -43,6 +45,16 @@ export const Footer = () => {
               <a href="mailto:info@thethryvemethod.com" className="flex items-center gap-3 hover:text-white transition-colors w-fit">
                 <Mail size={16} className="text-thryve-accent shrink-0" />
                 info@thethryvemethod.com
+              </a>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={t('whatsapp.aria_label')}
+                className="flex items-center gap-3 hover:text-white transition-colors w-fit"
+              >
+                <WhatsAppIcon className="w-4 h-4 text-thryve-accent shrink-0" />
+                {t('footer.whatsapp_cta')}
               </a>
               <div className="flex items-center gap-3 mt-2">
                 <span className="text-thryve-cream/80">KVK:</span> 74191187

@@ -37,11 +37,11 @@ export const Navbar = () => {
           </Link>
           
           <div className="hidden lg:flex items-center space-x-6 text-sm font-medium font-heading text-thryve-cream">
-            <Link to="/#method" className="hover:text-white transition-colors">{t('nav.method')}</Link>
             <Link to="/#stories" className="hover:text-white transition-colors">{t('nav.stories')}</Link>
+            <Link to="/#method" className="hover:text-white transition-colors">{t('nav.method')}</Link>
+            <Link to="/#contact" className="hover:text-white transition-colors">{t('nav.contact')}</Link>
             <Link to="/#testimonials" className="hover:text-white transition-colors">{t('nav.reviews')}</Link>
             <Link to="/#faq" className="hover:text-white transition-colors">{t('nav.faq')}</Link>
-            <Link to="/#contact" className="hover:text-white transition-colors">{t('nav.contact')}</Link>
             
             {/* Language Switcher (Desktop) */}
             <button 
@@ -99,11 +99,11 @@ export const Navbar = () => {
               aria-label="Mobile navigation"
             >
               {[
-                { name: t('nav.method'), path: '/#method' },
                 { name: t('nav.stories'), path: '/#stories' },
+                { name: t('nav.method'), path: '/#method' },
+                { name: t('nav.contact'), path: '/#contact' },
                 { name: t('nav.reviews'), path: '/#testimonials' },
                 { name: t('nav.faq'), path: '/#faq' },
-                { name: t('nav.contact'), path: '/#contact' },
                 { name: t('nav.audit'), path: '/performance-audit' },
               ].map((item, i) => (
                 <motion.button 

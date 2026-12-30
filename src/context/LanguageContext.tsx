@@ -14,10 +14,10 @@ const UI_TRANSLATIONS: Record<Language, Record<string, string>> = {
   NL: {
     // Navbar / Nav
     'nav.method': 'The Method',
-    'nav.stories': 'Stories',
+    'nav.stories': 'Resultaten',
     'nav.reviews': 'Reviews',
     'nav.faq': 'FAQ',
-    'nav.contact': 'Contact',
+    'nav.contact': 'Start nu',
     'nav.audit': 'Performance Audit',
 
     // StructureAndAudit
@@ -70,6 +70,7 @@ const UI_TRANSLATIONS: Record<Language, Record<string, string>> = {
     'footer.nederland': 'Nederland',
     'footer.kvk': 'KVK:',
     'footer.rechten': 'The Thryve Method. Alle rechten voorbehouden.',
+    'footer.whatsapp_cta': 'Vragen? App me op WhatsApp',
 
     // PerformanceAuditPage
     'audit_page.prev': 'Vorige',
@@ -127,10 +128,10 @@ const UI_TRANSLATIONS: Record<Language, Record<string, string>> = {
   ENG: {
     // Navbar / Nav
     'nav.method': 'The Method',
-    'nav.stories': 'Stories',
+    'nav.stories': 'Results',
     'nav.reviews': 'Reviews',
     'nav.faq': 'FAQ',
-    'nav.contact': 'Contact',
+    'nav.contact': 'Start now',
     'nav.audit': 'Performance Audit',
 
     // StructureAndAudit
@@ -183,6 +184,7 @@ const UI_TRANSLATIONS: Record<Language, Record<string, string>> = {
     'footer.nederland': 'Netherlands',
     'footer.kvk': 'CoC:',
     'footer.rechten': 'The Thryve Method. All rights reserved.',
+    'footer.whatsapp_cta': 'Questions? Message on WhatsApp',
 
     // PerformanceAuditPage
     'audit_page.prev': 'Previous',
