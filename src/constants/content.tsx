@@ -121,6 +121,20 @@ export const CLIENT_STORIES_BY_LANG: Record<'NL' | 'ENG', ClientStory[]> = {
       desc: "Na jaren worstelen met voeding en discipline heeft hij eindelijk de juiste structuur gevonden. In 15 weken naar zijn droomlichaam, en een mindset die ook zijn werk scherper maakte.",
       image: "/images/Sven.png",
       active: false
+    },
+    {
+      name: "Aymen",
+      title: "FYSIEK, MENTAAL EN SCHERPER IN ZIJN BUSINESS",
+      desc: "Veel meer dan fysieke resultaten. Meer energie, productiever in zijn onderneming naast zijn baan, en een leefstijl die nu echt vol te houden is.",
+      image: "/images/aymen.webp",
+      active: false
+    },
+    {
+      name: "Sam",
+      title: "DROGER, STERKER EN BEWUSTERE KEUZES",
+      desc: "Een resultaat dat hij zelf niet had verwacht. Vooral meer discipline en bewustere keuzes, met ruimte om nog steeds te genieten binnen zijn schema.",
+      image: "/images/Sam.webp",
+      active: false
     }
   ],
   ENG: [
@@ -143,6 +157,20 @@ export const CLIENT_STORIES_BY_LANG: Record<'NL' | 'ENG', ClientStory[]> = {
       title: "AFTER YEARS OF SEARCHING, FINALLY STRUCTURE",
       desc: "After years of struggling with nutrition and discipline he finally found the right structure. In 15 weeks to his dream body, and a mindset that also sharpened his work.",
       image: "/images/Sven.png",
+      active: false
+    },
+    {
+      name: "Aymen",
+      title: "PHYSICALLY, MENTALLY, AND SHARPER IN BUSINESS",
+      desc: "Much more than physical results. More energy, more productive in his business alongside his job, and a lifestyle that is finally sustainable.",
+      image: "/images/aymen.webp",
+      active: false
+    },
+    {
+      name: "Sam",
+      title: "LEANER, STRONGER, AND MORE MINDFUL CHOICES",
+      desc: "A result he didn't expect himself. Above all, more discipline and more mindful choices, with room to still enjoy life within his schedule.",
+      image: "/images/Sam.webp",
       active: false
     }
   ]
