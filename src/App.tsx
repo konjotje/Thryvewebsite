@@ -15,6 +15,7 @@ import { StructureAndAudit } from './components/sections/StructureAndAudit';
 import { PrivacyPolicy } from './components/pages/PrivacyPolicy';
 import PerformanceAuditPage from './components/performance-audit/PerformanceAuditPage';
 import { LanguageProvider, useLanguage } from './context/LanguageContext';
+import { WhatsAppButton } from './components/ui/WhatsAppButton';
 
 export default function App() {
   return (
@@ -142,6 +143,7 @@ function AppContent() {
         </Routes>
       </main>
       <Footer />
+      <WhatsAppButton />
       <SpeedInsights />
       <Analytics />
     </div>

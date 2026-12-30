@@ -49,6 +49,19 @@ const UI_TRANSLATIONS: Record<Language, Record<string, string>> = {
     'contact.title': 'KLAAR OM TE\nSTARTEN?',
     'contact.desc': 'Plan een gratis en vrijblijvende kennismaking. We bespreken je doelen, brengen je grootste obstakels in kaart en je ontdekt hoe The Thryve Method je verder kan helpen.',
 
+    // Onboarding / Aanmeldproces tijdlijn
+    'onboarding.subtitle': 'Aanmeldproces',
+    'onboarding.step1.label': 'Stap 1',
+    'onboarding.step1.text': 'Stuur een appje of boek direct een gratis kennismaking',
+    'onboarding.step2.label': 'Stap 2',
+    'onboarding.step2.text': 'Ontvang het intakeformulier en lever data aan',
+    'onboarding.step3.label': 'Stap 3',
+    'onboarding.step3.text': 'Ontvang je volledige plan binnen 3 werkdagen',
+
+    // Floating WhatsApp-knop
+    'whatsapp.message': 'Hoi Iven, ik ben geïnteresseerd in je coaching en zou graag meer willen weten over de opties.',
+    'whatsapp.aria_label': 'Stuur een WhatsApp-bericht naar Iven',
+
     // Footer
     'footer.desc': 'Premium online peak performance coaching voor mensen die het beste uit zichzelf willen halen. Meer energie, focus en rust, met een sterker lichaam en een helderder hoofd.',
     'footer.nav_title': 'Navigatie',
@@ -147,6 +160,19 @@ const UI_TRANSLATIONS: Record<Language, Record<string, string>> = {
     'contact.badge': 'Contact',
     'contact.title': 'READY TO\nSTART?',
     'contact.desc': 'Schedule a free, no-obligation introduction. We will discuss your goals, map out your biggest obstacles, and explore how The Thryve Method can help you move forward.',
+
+    // Onboarding / Aanmeldproces timeline
+    'onboarding.subtitle': 'Onboarding Process',
+    'onboarding.step1.label': 'Step 1',
+    'onboarding.step1.text': 'Send a WhatsApp message or book a free intro call directly',
+    'onboarding.step2.label': 'Step 2',
+    'onboarding.step2.text': 'Receive the intake form and submit your data',
+    'onboarding.step3.label': 'Step 3',
+    'onboarding.step3.text': 'Receive your complete plan within 3 business days',
+
+    // Floating WhatsApp button
+    'whatsapp.message': "Hi Iven, I'm interested in your coaching and would like to know more about the options available.",
+    'whatsapp.aria_label': 'Send a WhatsApp message to Iven',
 
     // Footer
     'footer.desc': 'Premium online peak performance coaching for individuals who want to get the best out of themselves. More energy, focus, and calm, with a stronger body and a clearer mind.',
