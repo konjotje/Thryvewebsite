@@ -64,7 +64,7 @@ const UI_TRANSLATIONS: Record<Language, Record<string, string>> = {
     'whatsapp.aria_label': 'Stuur een WhatsApp-bericht naar Iven',
 
     // Footer
-    'footer.desc': 'Premium online peak performance coaching voor mensen die het beste uit zichzelf willen halen. Meer energie, focus en rust, met een sterker lichaam en een helderder hoofd.',
+    'footer.desc': 'Online peak performance coaching voor mensen die het beste uit zichzelf willen halen. Meer energie, focus en rust, met een sterker lichaam en een helderder hoofd.',
     'footer.nav_title': 'Navigatie',
     'footer.over_mij': 'Over mij',
     'footer.nederland': 'Nederland',
@@ -178,7 +178,7 @@ const UI_TRANSLATIONS: Record<Language, Record<string, string>> = {
     'whatsapp.aria_label': 'Send a WhatsApp message to Iven',
 
     // Footer
-    'footer.desc': 'Premium online peak performance coaching for individuals who want to get the best out of themselves. More energy, focus, and calm, with a stronger body and a clearer mind.',
+    'footer.desc': 'Online peak performance coaching for individuals who want to get the best out of themselves. More energy, focus, and calm, with a stronger body and a clearer mind.',
     'footer.nav_title': 'Navigation',
     'footer.over_mij': 'About me',
     'footer.nederland': 'Netherlands',
